@@ -14,6 +14,3 @@
 **Notes from reading all the abstracts/skimming some of the papers on the research projects**
 
 The bias paper is SO COOL. Dense academic writing is hard for me but the material is fascinating. The whole thing is about computers helping people figure out the assumptions their brain makes that may or may not be serving them. In visual analytics the graphics I was drawn toward making were often Bayesian which makes that more interesting, but it feels less compelling than examining bias. I think data literacy is sooo interesting, I am super invested in accessibility and frustrated with the elitism of information and feel excited about looking at accessibility with data and visualizations, for whom the whole point is to be readable. The personality-traits-affect-visualizations is neat, but the frequency of contradictions stresses me out. Right now I’m leaning toward adaptive filtering and visualizations literacy.
-
-## 5/25/2021 Looking into Visualizations Literacy and Adaptive Filtering
-
