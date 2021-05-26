@@ -51,3 +51,18 @@ I am getting more interested in Bayesian reasoning. I still don't get what the a
 I think I have a decent grasp of all the projects except large-scale multimodel data. Its only article has a paywall and while the premise seems cool I'm not that invested in learning more about it.
 
 I definitely see how all of these projects are related, which feels cool and exciting. I can see many pieces that could be useful for the other projects. 
+
+# Starting Adaptive Filtering Algorithm\
+Expected Data Structures: \
+Data Pt (one per each entry in the data set)\
+Interaction (One per interaction type, ie click, hover)\
+State (Combination of one data point and one interaction, and maybe probablities to other states)\
+Markov Chain (Keeps track of states)
+
+We need our expected Markov chain, the user inputted chain, and to quantify the coverage and distribution bias based on the difference between them.
+
+Definitions:\
+Markov chain - [Special finite state machine](https://brilliant.org/wiki/markov-chains/#:~:text=A%20Markov%20chain%20is%20a,possible%20future%20states%20are%20fixed.)\
+Coverage - how much of the data the user looks at\
+Distribution - how evenly the user looks at the data
+Cardinality - size of a set\
