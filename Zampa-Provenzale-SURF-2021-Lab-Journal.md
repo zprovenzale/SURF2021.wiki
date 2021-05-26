@@ -15,7 +15,7 @@ Reading about personality traits and data I notice a strong urge guess which tra
 
 Note that when comparing how different people view graphs, the idea is NOT to show that some people/traits are better. The idea is people are different and if we show this person this graph and that person that graph, it will be more useful than if we gave this person that graph and that person this graph. The issue with accessibility is that academic people make all "that" graph, graphs that white wealthy educated people understand easily. We should also make "this" graph, graphs that marginalized people understand well easily.
 
-## 5/25/21
+## 5/25/21 Looking into Visualization Literacy and getting a base idea of the other projects
 
 **Visualization Literacy big idea and tasks:**\
 People have varying ability to understand visualizations. If we can classify the literacy needed to understand different visualizations and the literacy of users, we can match people to visuals they can understand. This is an emerging project with room for new terms, definitions, and experiment design.
@@ -33,3 +33,7 @@ All the collaborators gave lil presentations on the stuff they do, and one was l
 Adaptive filtering still seems very cool, and I think it might be the algorithm one. If so that is what I want to work on.
 
 As of today I think I reasonably understand the projects for individual differences, visualizations literacy, and adaptive filtering. I have not read all their papers cover to cover, but I have looked over them enough to get the gist. I have a vague grasp of Bayesian reasoning and large-scale multimodel data. I am most interested in adaptive filtering, and then individual difference and Bayesian reasoning.
+
+## 5/26/2021
+
+I read the Adaptive Filtering Emily Wall paper more thoroughly, and tried to think about what I would need to implement her algorithm. The main things I would need to learn are Markov chains and some amount of statistics, I think pretty basic distribution and p value stuff which I have learned before but don't remember. I put statistics as don't-like-bad-at on my chart, but this task is motivating enough that I wouldn't mind learning some statistics to do it, and I very much want to be able to create algorithms, and create them based on their explanation in academic papers. Apparently some basic statistics and Markov chains will allow me to build more different algorithms which makes it worth it, and learning whatever skills I need to create an algorithm I read about is a skill I want. I wonder what language this should be in, R is probable and will be hard for me but I am willing to learn it. I feel pretty delighted to join this project.
