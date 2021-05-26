@@ -38,7 +38,7 @@ Adaptive filtering still seems very cool, and I think it might be the algorithm 
 
 As of today I think I reasonably understand the projects for individual differences, visualizations literacy, and adaptive filtering. I have not read all their papers cover to cover, but I have looked over them enough to get the gist. I have a vague grasp of Bayesian reasoning and large-scale multimodel data. I am most interested in adaptive filtering, and then individual difference and Bayesian reasoning.
 
-## 5/26/2021
+## 5/26/2021 Starting Adaptive Filtering, wrapping up looking at other projects
 
 **Adaptive Filtering Work**\
 I read the Adaptive Filtering Emily Wall paper more thoroughly, and tried to think about what I would need to implement her algorithm. The main things I would need to learn are Markov chains and some amount of statistics, I think pretty basic distribution and p value stuff which I have learned before but don't remember. I put statistics as don't-like-bad-at on my chart, but this task is motivating enough that I wouldn't mind learning some statistics to do it, and I very much want to be able to create algorithms, and create them based on their explanation in academic papers. Apparently some basic statistics and Markov chains will allow me to build more different algorithms which makes it worth it, and learning whatever skills I need to create an algorithm I read about is a skill I want. I wonder what language this should be in, R is probable and will be hard for me but I am willing to learn it. I feel pretty delighted to join this project.
@@ -52,14 +52,19 @@ I think I have a decent grasp of all the projects except large-scale multimodel 
 
 I definitely see how all of these projects are related, which feels cool and exciting. I can see many pieces that could be useful for the other projects. 
 
-# Starting Adaptive Filtering Algorithm\
+### Starting Adaptive Filtering Algorithm\
 Expected Data Structures: \
 Data Pt (one per each entry in the data set)\
 Interaction (One per interaction type, ie click, hover)\
-State (Combination of one data point and one interaction, and maybe probablities to other states)\
+State (Combination of one data point and one interaction, and maybe probabilities to other states)\
 Markov Chain (Keeps track of states)
 
 We need our expected Markov chain, the user inputted chain, and to quantify the coverage and distribution bias based on the difference between them.
+
+Coverage bias:\
+Expected unique data points after k interactions with N total points can be found by (N^k - (N-k)^k)/(N^(k-1)) as shown in Walls paper. The bias value between 0 and 1 can be found with 1-(numberOfPoints/expectedNumberOfPoints).
+
+Next I need to figure out how to calculate distribution bias, which looks much more difficult.
 
 Definitions:\
 Markov chain - [Special finite state machine](https://brilliant.org/wiki/markov-chains/#:~:text=A%20Markov%20chain%20is%20a,possible%20future%20states%20are%20fixed.)\
