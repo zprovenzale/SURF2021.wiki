@@ -42,6 +42,8 @@ I read the Adaptive Filtering Emily Wall paper more thoroughly, and tried to thi
 **Individual Differences Work**\
 The individual differences, looking for relevancy seems like it could be terribly tedious, or it could feed the meticulous detail-oriented part of my brain. I feel interested in at least trying it out, maybe working on this project a couple hours a week.
 
-I am getting more interested in Bayesian reasoning. I still don't get what the actual work I would be doing is, but I think the information in all three papers is fascinating and useful. I'm excited for the "more info" meeting tommorrow.
+I am getting more interested in Bayesian reasoning. I still don't get what the actual work I would be doing is, but I think the information in all three papers is fascinating and useful. I'm excited for the "more info" meeting tomorrow.
 
 I think I have a decent grasp of all the projects except large-scale multimodel data. Its only article has a paywall and while the premise seems cool I'm not that invested in learning more about it.
+
+I definitely see how all of these projects are related, which feels cool and exciting. I can see many pieces that could be useful for the other projects. 
