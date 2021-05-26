@@ -61,12 +61,12 @@ Markov Chain (Keeps track of states)
 
 We need our expected Markov chain, the user inputted chain, and to quantify the coverage and distribution bias based on the difference between them.
 
-Coverage bias:\
+**Coverage bias:**\
 Expected unique data points after k interactions with N total points can be found by (N^k - (N-k)^k)/(N^(k-1)) as shown in Walls paper. The bias value between 0 and 1 can be found with 1-(numberOfPoints/expectedNumberOfPoints).
 
 Next I need to figure out how to calculate distribution bias, which looks much more difficult.
 
-Definitions:\
+**Definitions:**\
 Markov chain - [Special finite state machine](https://brilliant.org/wiki/markov-chains/#:~:text=A%20Markov%20chain%20is%20a,possible%20future%20states%20are%20fixed.)\
 Coverage - how much of the data the user looks at\
 Distribution - how evenly the user looks at the data
