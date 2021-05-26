@@ -1,3 +1,5 @@
+[5/25/21](https://github.com/zprovenzale/SURF2021/wiki/Zampa-Provenzale-SURF-2021-Lab-Journal/_edit#52521-looking-into-visualization-literacy-and-getting-a-base-idea-of-the-other-projects)
+
 ## 5/4/21 Introduction
 
 **Reminders on what this lab journal is for**
