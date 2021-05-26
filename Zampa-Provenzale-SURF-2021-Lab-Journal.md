@@ -1,6 +1,6 @@
 [5/24/21](https://github.com/zprovenzale/SURF2021/wiki/Zampa-Provenzale-SURF-2021-Lab-Journal#52421-introduction)\
 [5/25/21](https://github.com/zprovenzale/SURF2021/wiki/Zampa-Provenzale-SURF-2021-Lab-Journal#52521-looking-into-visualization-literacy-and-getting-a-base-idea-of-the-other-projects)\
-[5/26/21](https://github.com/zprovenzale/SURF2021/wiki/Zampa-Provenzale-SURF-2021-Lab-Journal#5262021)\
+[5/26/21](https://github.com/zprovenzale/SURF2021/wiki/Zampa-Provenzale-SURF-2021-Lab-Journal#5262021-starting-adaptive-filtering-wrapping-up-looking-at-other-projects)
 
 ## 5/24/21 Introduction
 
