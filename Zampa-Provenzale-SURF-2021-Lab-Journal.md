@@ -71,3 +71,9 @@ Markov chain - [Special finite state machine](https://brilliant.org/wiki/markov-
 Coverage - how much of the data the user looks at\
 Distribution - how evenly the user looks at the data
 Cardinality - size of a set\
+
+## 5/27/2021
+
+Today I went to more presentations of projects. Turns out the algorithm above has already been implemented so that was a waste of time. I'm feeling more hesitant to start working on stuff without guidance and commitment, but it might be a minute before teams are settled and idk what I will do in the meantime.
+
+I'm feeling super excited about Ab's data is personal project, I have lots of ideas about what touches people and why their experiment did not give the results expected. Its hard to make things objectively personal. Making it about Covid was a great try but didn't quite work. I think I could design one that would work. Depending, however, on what we mean by "personal," which I might be able to influence.
