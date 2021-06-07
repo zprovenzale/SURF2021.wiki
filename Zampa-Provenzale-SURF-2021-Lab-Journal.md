@@ -76,4 +76,16 @@ Cardinality - size of a set\
 
 Today I went to more presentations of projects. Turns out the algorithm above has already been implemented so that was a waste of time. I'm feeling more hesitant to start working on stuff without guidance and commitment, but it might be a minute before teams are settled and idk what I will do in the meantime.
 
-I'm feeling super excited about Ab's data is personal project, I have lots of ideas about what touches people and why their experiment did not give the results expected. Its hard to make things objectively personal. Making it about Covid was a great try but didn't quite work. I think I could design one that would work. Depending, however, on what we mean by "personal," which I might be able to influence.
+I'm feeling super excited about Ab's data is personal project, I have lots of ideas about what touches people and why their experiment did not give the results expected. Its hard to make things objectively personal. Making it about Covid was a great try but didn't quite work. I think I could design one that would work. Depending on what we mean by "personal."
+
+## 6/4/2021
+
+I was assigned to visual literacy and Bayes. We have not done a ton this week cause Ab is busy with their dissertation. 
+
+Addie and I met to talk about visual literacy which was super interesting. She is frustrated by how bad education around graphs is, and improving the education system is why she is interested in this project. I'm sure how I feel about that. I think the whole system of education is suspicious and I don't know how much I care about adding to it? At least not in the linear-know-more-or-less-one-type-of-knowledge-elitist way it exists now. I think I would be frustrated with any linear visual literacy system, I think its messier than that and forcing it to be linear reinforces an immoral education system based on valuing "more" educated people over others. I'm trying to think about what types of education I feel comfortable with and how it overlaps with accessibility.
+
+Within Bayes I joined Mels code refactoring project. Its confusing, I'm not totally sure what we are supposed to do. I thiink we are condensing the many files that control the interactive pieces of graphs into one file and make which interactions being used a parameter. Addie, Jeriko, Esa and I are interested in the project. Jeriko and I have experience with javascript and Addie and Esa don't. For the first while at least a lot of collaboration would be good to help Addie and Esa get a foothold in javascript.
+
+## 6/7/2021
+ 
+Visual Literacy ppl met with Ab today. People seem pretty excited about the education aspect, and also the non-linear idea. We are all gonna find a piece from previous work that we think is good and that we can build on to discuss in a meeting early next week.
