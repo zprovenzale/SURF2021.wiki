@@ -90,4 +90,10 @@ Within Bayes I joined Mels code refactoring project. Its confusing, I'm not tota
 
 ## 6/7/2021
  
+**Starting Visual Literacy**
 Visual Literacy ppl met with Ab today. People seem pretty excited about the education aspect, and also the non-linear idea. We are all gonna find a piece from previous work that we think is good and that we can build on to discuss in a meeting early next week.
+
+## 6/8/2021
+
+**Setting up Code Refactoring**
+Code refactoring! The students on the project met today to discuss and come up with a game plan. One project: Condense all the Stims into 1 file with a parameter for which to run. For right now, figure out how the code works, add comments, come up with a structure for the one file. Other project: look through Mels code and figure out whats happening. Make it cleaner, more commented, more sensical variable names, etc. For now we will collectively look at Mels code and I might work on the stims part a bit on my own.
