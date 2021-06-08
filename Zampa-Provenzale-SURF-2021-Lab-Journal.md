@@ -1,7 +1,3 @@
-[5/24/21](https://github.com/zprovenzale/SURF2021/wiki/Zampa-Provenzale-SURF-2021-Lab-Journal#52421-introduction)\
-[5/25/21](https://github.com/zprovenzale/SURF2021/wiki/Zampa-Provenzale-SURF-2021-Lab-Journal#52521-looking-into-visualization-literacy-and-getting-a-base-idea-of-the-other-projects)\
-[5/26/21](https://github.com/zprovenzale/SURF2021/wiki/Zampa-Provenzale-SURF-2021-Lab-Journal#5262021-starting-adaptive-filtering-wrapping-up-looking-at-other-projects)
-
 ## 5/24/21 Introduction
 
 **Reminders on what this lab journal is for**
@@ -97,3 +93,6 @@ Visual Literacy ppl met with Ab today. People seem pretty excited about the educ
 
 **Setting up Code Refactoring**
 Code refactoring! The students on the project met today to discuss and come up with a game plan. One project: Condense all the Stims into 1 file with a parameter for which to run. For right now, figure out how the code works, add comments, come up with a structure for the one file. Other project: look through Mels code and figure out whats happening. Make it cleaner, more commented, more sensical variable names, etc. For now we will collectively look at Mels code and I might work on the stims part a bit on my own.
+
+**Starting Condensing Stims: renaming based on organization and interaction**
+I installed visual studio and connected it with github, which was surprisingly hard. Then I added all the stims to html files. I spent a long time looking through the code to figure out which ones were organized by grouped, aligned and randomized, and which had interactions of tooltip, hover, drag, checkbox all (cbAll) and checkbox none (cbNone). Note that the checkboxes all or none refers to whether the boxes begin all checked or none checked. Side thought - what is stims short for?? Anyway after reading the code for a while and coming up with some good guesses about which was which I got stuck and looked for more resources. I found the index file, which labels all the stims!! Which makes sense. I renamed all the files based on their organization and interaction. But, the index file labels organization by "better," "middle," and "worse." I think that better is grouped, middle is aligned, and worse is randomized, but I may have misinterpreted that.
