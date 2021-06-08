@@ -48,7 +48,7 @@ I think I have a decent grasp of all the projects except large-scale multimodel 
 
 I definitely see how all of these projects are related, which feels cool and exciting. I can see many pieces that could be useful for the other projects. 
 
-### Starting Adaptive Filtering Algorithm\
+### Starting Adaptive Filtering Algorithm
 Expected Data Structures: \
 Data Pt (one per each entry in the data set)\
 Interaction (One per interaction type, ie click, hover)\
@@ -65,7 +65,7 @@ Next I need to figure out how to calculate distribution bias, which looks much m
 **Definitions:**\
 Markov chain - [Special finite state machine](https://brilliant.org/wiki/markov-chains/#:~:text=A%20Markov%20chain%20is%20a,possible%20future%20states%20are%20fixed.)\
 Coverage - how much of the data the user looks at\
-Distribution - how evenly the user looks at the data
+Distribution - how evenly the user looks at the data\
 Cardinality - size of a set\
 
 ## 5/27/2021
@@ -91,8 +91,8 @@ Visual Literacy ppl met with Ab today. People seem pretty excited about the educ
 
 ## 6/8/2021
 
-**Setting up Code Refactoring**
+**Setting up Code Refactoring**\
 Code refactoring! The students on the project met today to discuss and come up with a game plan. One project: Condense all the Stims into 1 file with a parameter for which to run. For right now, figure out how the code works, add comments, come up with a structure for the one file. Other project: look through Mels code and figure out whats happening. Make it cleaner, more commented, more sensical variable names, etc. For now we will collectively look at Mels code and I might work on the stims part a bit on my own.
 
-**Starting Condensing Stims: renaming based on organization and interaction**
+**Starting Condensing Stims: renaming based on organization and interaction**\
 I installed visual studio and connected it with github, which was surprisingly hard. Then I added all the stims to html files. I spent a long time looking through the code to figure out which ones were organized by grouped, aligned and randomized, and which had interactions of tooltip, hover, drag, checkbox all (cbAll) and checkbox none (cbNone). Note that the checkboxes all or none refers to whether the boxes begin all checked or none checked. Side thought - what is stims short for?? Anyway after reading the code for a while and coming up with some good guesses about which was which I got stuck and looked for more resources. I found the index file, which labels all the stims!! Which makes sense. I renamed all the files based on their organization and interaction. But, the index file labels organization by "better," "middle," and "worse." I think that better is grouped, middle is aligned, and worse is randomized, but I may have misinterpreted that.
