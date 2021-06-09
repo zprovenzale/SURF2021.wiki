@@ -48,7 +48,7 @@ I think I have a decent grasp of all the projects except large-scale multimodel 
 
 I definitely see how all of these projects are related, which feels cool and exciting. I can see many pieces that could be useful for the other projects. 
 
-### Starting Adaptive Filtering Algorithm
+# Starting Adaptive Filtering Algorithm
 Expected Data Structures: \
 Data Pt (one per each entry in the data set)\
 Interaction (One per interaction type, ie click, hover)\
@@ -86,7 +86,7 @@ Within Bayes I joined Mels code refactoring project. Its confusing, I'm not tota
 
 ## 6/7/2021
  
-**Starting Visual Literacy**
+**Starting Visual Literacy**\
 Visual Literacy ppl met with Ab today. People seem pretty excited about the education aspect, and also the non-linear idea. We are all gonna find a piece from previous work that we think is good and that we can build on to discuss in a meeting early next week.
 
 ## 6/8/2021
@@ -94,5 +94,14 @@ Visual Literacy ppl met with Ab today. People seem pretty excited about the educ
 **Setting up Code Refactoring**\
 Code refactoring! The students on the project met today to discuss and come up with a game plan. One project: Condense all the Stims into 1 file with a parameter for which to run. For right now, figure out how the code works, add comments, come up with a structure for the one file. Other project: look through Mels code and figure out whats happening. Make it cleaner, more commented, more sensical variable names, etc. For now we will collectively look at Mels code and I might work on the stims part a bit on my own.
 
-**Starting Condensing Stims: renaming based on organization and interaction**\
+**Starting Condensing Stims: Renaming Based on Organization and Interaction**\
 I installed visual studio and connected it with github, which was surprisingly hard. Then I added all the stims to html files. I spent a long time looking through the code to figure out which ones were organized by grouped, aligned and randomized, and which had interactions of tooltip, hover, drag, checkbox all (cbAll) and checkbox none (cbNone). Note that the checkboxes all or none refers to whether the boxes begin all checked or none checked. Side thought - what is stims short for?? Anyway after reading the code for a while and coming up with some good guesses about which was which I got stuck and looked for more resources. I found the index file, which labels all the stims!! Which makes sense. I renamed all the files based on their organization and interaction. But, the index file labels organization by "better," "middle," and "worse." I think that better is grouped, middle is aligned, and worse is randomized, but I may have misinterpreted that.
+
+## 6/9/2021
+
+**Github on Big Projects HowTo**\
+I'm learning how to use github for professional work! Some notes about how it works for a year from now when I get a job: Forking copies a project to your github and makes a branch. Cloning copies a project to your computer. When adding to someone else's project start with forking it, then cloning. Commit frequently and give a message with each commit that says clearly what you changed. You can push in bigger chunks, and create a pull request every now and then. Pushing moves your changes to your forked repository. Pull requests shows your changes to the main persons repository list of your commits, and you can add comments around those commits. Then they can approve or reject each individual commit, and see which ones create conflicts. I would like to think of committing as telling a story, explaining what changes you have made. Say enough that the reader can follow what you have changed and decide whether to keep it, but not so much that they have to search for the relevant info.
+
+**Condensing Stims: Difference between cbAll and cbNone**\
+The only difference between the cbAll and cbNone for each of the three organization types is that in lines 14, 16, 18, and 20 one has "onclick = "checks()"" and the other has "checked onclick = "checks()"" under the div form-id="checks" input-type="checkboxes". Combining these would be the simplest starting place because the differences are so small. But I'm not really sure how to do it. I figure there will be some kind of global variable parameter specifying organization and interaction. Given an organization type and checkbox interaction, if the cb is none then the attribute onclick for the inputs under the form id="checks" would be "checks()", and if the cb is all then the attribute clicked onclick would be "checks()." Unfortunately I only have a loose grasp of tags and attributes. I don't understand the difference between onclick and clicked onclick, but the former must all the checkboxes start unclicked and the latter makes them start clicked.  I also feel a bit lost on the separation between html and javascript, and if thats related to div vs. script. Like can I use an if statement in a div? Can I call a div within a script? How should I make this attribute difference conditional?
+
