@@ -107,9 +107,9 @@ The only difference between the cbAll and cbNone for each of the three organizat
 
 **Condensing Stims: Conditional Attributes of Tags**\
 Update I consulted stack overflow, and it looks like I can make a conditional within the line of div, like:\
- <input type="checkbox" id="name" {% if interaction.cbAll %}checked{% endif %}>\
+ <input type="checkbox" id="name" {% if interaction.cbAll %}checked{% endif %}> from this [link]([https://stackoverflow.com/questions/28644951/how-to-apply-conditional-attribute-to-html-element-in-template/28645034#28645034?newreg=099787483a8a49b0a9f22e8a0142e327](https://stackoverflow.com/questions/28644951/how-to-apply-conditional-attribute-to-html-element-in-template/28645034#28645034?newreg=099787483a8a49b0a9f22e8a0142e327))\
 Also, I thiiink the checked attribute is independent from the onclick attribute, it just is true or not so it does not need to be set equal to anything.
-
+# 
 **Condensing Stims TODO**\
 Next I need to decide how I will represent the organizationand interaction variables, like as strings that can be equal to "drag" or "hover," which is probably the most clear to a reader. And put that variable somewhere, eventually as a parameter, which I don't currently know how to do. I also need a way to test code, which will be real tricky. I started downloading the suggested software, but like, I don't know how the stims tie into the rest of the code. What is being used now instead of them? and I don't want to push a change to replace it yet cause my version is noooot working well enough to be reliable. But I editing the code a bunch without testing is scary, so I I'm not sure what to do about that. And then I need to figure out the differences between the other fourteen stims and decide how to combine them (ok and again WHAT does stim stand for. Is saying stims plural appropriate??).
 
