@@ -133,4 +133,9 @@ Update we just met with Mel and already did the stims condensing/paramaterizing.
 Ahhhhh starting Ab's Bayes!! I'm so excited abt it! I've had burning ideas for next steps for a while and I finally was able to share them and Ab seems lit about it and Esa had another cool idea to build off it and I am so delighted.
 
 ## 6/14/2021
+
 Mels Bayes met today and she showed us how to add new scenarios. But we need to install redis to test it and my redis download is super not working. Mel tried to help for a while but it just keeps opening this internet explorer window, and then you can choose open but it opens the same window. Being able to test is critical for this part soooo next thing I need to do is get redis up. Mel said she's just googling which I can do but that if I really get stuck she will help me.
+
+## 6/15/2021
+
+Downloading redis on windows is super not working. I tried this links instructions: [https://riptutorial.com/redis/example/29962/installing-and-running-redis-server-on-windows](https://riptutorial.com/redis/example/29962/installing-and-running-redis-server-on-windows) and I got to the end and it was like "you can now use redis" but none of the commands from github/mel are working. I met with Yutong and she's trying this other set of instructions and the whole thing is frustrating and should be working but isn't.
