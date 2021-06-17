@@ -138,8 +138,13 @@ Mels Bayes met today and she showed us how to add new scenarios. But we need to 
 
 ## 6/15/2021
 
+**Get redis on windows**
 Downloading redis on windows is super not working. I tried this links instructions: [https://riptutorial.com/redis/example/29962/installing-and-running-redis-server-on-windows](https://riptutorial.com/redis/example/29962/installing-and-running-redis-server-on-windows) and I got to the end and it was like "you can now use redis" but none of the commands from github/mel are working. I met with Yutong and she's trying this other set of instructions and the whole thing is frustrating and should be working but isn't.
 
 ## 6/17/2021
 
+**Still failing to get redis to work, making progress on code-refactoring anyway**
 I have spent a million hours trying to get redis to work with help from Yutong, Ivy, and Mel, and its still not working. Mel showed me a workaround where I run python directly on my computer which lets me do front end stuff, like the scenarios we were trying to fix this week. I added two scenarios with no trouble, thankfully. It was a relief to be able to do something useful after so long failing to get redis to work. But I can't edit back end stuff (although I'm not exactly sure why or what that means) so I still need to get redis working. Its really not and it really should be.
+
+**Github success**
+In other news Mel is sending people having trouble with github to me, because the changes I made with the stims were done the way she wants! Accomplishment! Pride! I like feeling good at things and github is so confusing until its not. And I like showing people how to do stuff and organizing the information in my head in a way that other people can follow. I don't quite want to be a teacher, but I feel excited about training new people in whatever work I end up doing.
