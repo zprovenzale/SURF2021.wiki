@@ -99,6 +99,7 @@ I installed visual studio and connected it with github, which was surprisingly h
 
 ## 6/9/2021
 
+### GitHub HowTo!
 **Github on Big Projects HowTo**\
 I'm learning how to use github for professional work! Some notes about how it works for a year from now when I get a job: Forking copies a project to your github and makes a branch. Cloning copies a project to your computer. When adding to someone else's project start with forking it, then cloning. Commit frequently and give a message with each commit that says clearly what you changed. You can push in bigger chunks, and create a pull request every now and then. Pushing moves your changes to your forked repository. Pull requests shows your changes to the main persons repository list of your commits, and you can add comments around those commits. Then they can approve or reject each individual commit, and see which ones create conflicts. I would like to think of committing as telling a story, explaining what changes you have made. Say enough that the reader can follow what you have changed and decide whether to keep it, but not so much that they have to search for the relevant info.
 
@@ -130,21 +131,23 @@ Update we just met with Mel and already did the stims condensing/paramaterizing.
 
 ## 6/11/2021
 
+**Abs Bayes first meeting**
 Ahhhhh starting Ab's Bayes!! I'm so excited abt it! I've had burning ideas for next steps for a while and I finally was able to share them and Ab seems lit about it and Esa had another cool idea to build off it and I am so delighted.
 
 ## 6/14/2021
 
+**Start trying to get redis**\
 Mels Bayes met today and she showed us how to add new scenarios. But we need to install redis to test it and my redis download is super not working. Mel tried to help for a while but it just keeps opening this internet explorer window, and then you can choose open but it opens the same window. Being able to test is critical for this part soooo next thing I need to do is get redis up. Mel said she's just googling which I can do but that if I really get stuck she will help me.
 
 ## 6/15/2021
 
-**Get redis on windows**
+**trying to redis on windows**
 Downloading redis on windows is super not working. I tried this links instructions: [https://riptutorial.com/redis/example/29962/installing-and-running-redis-server-on-windows](https://riptutorial.com/redis/example/29962/installing-and-running-redis-server-on-windows) and I got to the end and it was like "you can now use redis" but none of the commands from github/mel are working. I met with Yutong and she's trying this other set of instructions and the whole thing is frustrating and should be working but isn't.
 
 ## 6/17/2021
 
-**Still failing to get redis to work, making progress on code-refactoring anyway**
+**Still failing to get redis to work, making progress on code-refactoring anyway**\
 I have spent a million hours trying to get redis to work with help from Yutong, Ivy, and Mel, and its still not working. Mel showed me a workaround where I run python directly on my computer which lets me do front end stuff, like the scenarios we were trying to fix this week. I added two scenarios with no trouble, thankfully. It was a relief to be able to do something useful after so long failing to get redis to work. But I can't edit back end stuff (although I'm not exactly sure why or what that means) so I still need to get redis working. Its really not and it really should be.
 
-**Github success**
+**Github success**\
 In other news Mel is sending people having trouble with github to me, because the changes I made with the stims were done the way she wants! Accomplishment! Pride! I like feeling good at things and github is so confusing until its not. And I like showing people how to do stuff and organizing the information in my head in a way that other people can follow. I don't quite want to be a teacher, but I feel excited about training new people in whatever work I end up doing.
