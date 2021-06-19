@@ -151,3 +151,8 @@ I have spent a million hours trying to get redis to work with help from Yutong, 
 
 **Github success**\
 In other news Mel is sending people having trouble with github to me, because the changes I made with the stims were done the way she wants! Accomplishment! Pride! I like feeling good at things and github is so confusing until its not. And I like showing people how to do stuff and organizing the information in my head in a way that other people can follow. I don't quite want to be a teacher, but I feel excited about training new people in whatever work I end up doing.
+
+## 6/18/2021
+
+**Fiddling**\
+Today I helped someone figure out github and brainstormed for the covid-bayes project.
