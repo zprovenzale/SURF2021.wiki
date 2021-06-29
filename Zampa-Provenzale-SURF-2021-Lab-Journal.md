@@ -156,3 +156,6 @@ In other news Mel is sending people having trouble with github to me, because th
 
 **Fiddling**\
 Today I helped someone figure out github and brainstormed for the covid-bayes project.
+
+## 6/25/2021
+This week I mostly have been brainstorming for covid-bayes. Esa and I are working together in a political direction. I am feeling frustrated with how I can come up with ideas that I am interested in but figuring out what other people or lots of people are interested in is really hard. We started by making a big list of possible political topics, then went through and narrowed them down based on how widely interesting we think they are, how feasible the data is to get, and how well the situation lends itself to a Bayesian reasoning problem. We have sevenish solid ideas, and are gonna meet with Ab and talk to other people about there thoughts on what we have so far before picking final ones.
