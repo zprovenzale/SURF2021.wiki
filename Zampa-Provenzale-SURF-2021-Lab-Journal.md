@@ -159,3 +159,13 @@ Today I helped someone figure out github and brainstormed for the covid-bayes pr
 
 ## 6/25/2021
 This week I mostly have been brainstorming for covid-bayes. Esa and I are working together in a political direction. I am feeling frustrated with how I can come up with ideas that I am interested in but figuring out what other people or lots of people are interested in is really hard. We started by making a big list of possible political topics, then went through and narrowed them down based on how widely interesting we think they are, how feasible the data is to get, and how well the situation lends itself to a Bayesian reasoning problem. We have sevenish solid ideas, and are gonna meet with Ab and talk to other people about there thoughts on what we have so far before picking final ones.
+
+## 6/30/2021
+**Redis workaround**\
+Still no redis. The python workaround command is: py -m http.server
+
+**Yay I know things**\
+I helped another person with git today! Something was up with their code and I accurately guessed how to fix it from talking to them and looking at their forked git from my end. Heeheehee I like feeling good at coding work. I'm gonna be a freakin master at git by the end of these ten weeks.
+
+**adding comments to what code controls the size of different pieces of the viz in the bayes experiment**\
+Working on making the bayes experiment responsive to window size. I super don't know how to do this and I don't know the code I'm working with, so its going slow. I have good guesses about what affects size/position of stuff on the screen, so I am changing certain numbers and seeing what happens and then adding comments to remind my self what changes what. Once I have a better handle on how to change the sizing of different things on the page I'll start making changes to the code other than comments.
