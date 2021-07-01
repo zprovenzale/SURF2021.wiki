@@ -169,3 +169,8 @@ I helped another person with git today! Something was up with their code and I a
 
 **adding comments to what code controls the size of different pieces of the viz in the bayes experiment**\
 Working on making the bayes experiment responsive to window size. I super don't know how to do this and I don't know the code I'm working with, so its going slow. I have good guesses about what affects size/position of stuff on the screen, so I am changing certain numbers and seeing what happens and then adding comments to remind my self what changes what. Once I have a better handle on how to change the sizing of different things on the page I'll start making changes to the code other than comments.
+
+##7/1/2021
+
+**height2 for making window size dyamic**\
+I've added a bunch of comments to the code (the file static_grouped.html) and finally found a piece that we will definitely want to change to make the screen size dynamic! each scenario has a variable height2 which affects how close the "I am ready to see the next question button" is to the image. Each scenario has its own height2 so I will probably make a function that automatically decreases height2 based on the window size to add in to the already existing height2 values. 
