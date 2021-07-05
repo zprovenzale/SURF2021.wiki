@@ -172,5 +172,12 @@ Working on making the bayes experiment responsive to window size. I super don't 
 
 ##7/1/2021
 
-**height2 for making window size dyamic**\
-I've added a bunch of comments to the code (the file static_grouped.html) and finally found a piece that we will definitely want to change to make the screen size dynamic! each scenario has a variable height2 which affects how close the "I am ready to see the next question button" is to the image. Each scenario has its own height2 so I will probably make a function that automatically decreases height2 based on the window size to add in to the already existing height2 values. Also near the top there is a variable icon_scale which controls the size of the people
+**figuring out how to making window size dyamic**\
+I've added a bunch of comments to the code (the file static_grouped.html) and finally found a piece that we will definitely want to change to make the screen size dynamic! each scenario has a variable height2 which affects how close the "I am ready to see the next question button" is to the image. Each scenario has its own height2 so I will probably make a function that automatically decreases height2 based on the window size to add in to the already existing height2 values. Also online 143 there is a variable icon_scale which controls the size of the people. The var margin on line 144 controls how close the image is to the words above it. Then there is the margin for the four labels above the image around line 14. 
+
+##7/2/2021
+
+**Minimum instead of dynamic window size**\
+Mel decided instead of making the window size dynamic we would just make a minimum screen size. If their screen size is too small at the beginning they can't take the study and if they make the window size smaller in the middle of the study we prevent them from continuing until they make the screen size bigger. *Frustration from once again doing work that was later decided unecessary.* This is much easier and I implemented it with an event listener for screen size and an alert pop up.
+
+ 
