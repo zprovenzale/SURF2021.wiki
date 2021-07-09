@@ -170,14 +170,24 @@ I helped another person with git today! Something was up with their code and I a
 **adding comments to what code controls the size of different pieces of the viz in the bayes experiment**\
 Working on making the bayes experiment responsive to window size. I super don't know how to do this and I don't know the code I'm working with, so its going slow. I have good guesses about what affects size/position of stuff on the screen, so I am changing certain numbers and seeing what happens and then adding comments to remind my self what changes what. Once I have a better handle on how to change the sizing of different things on the page I'll start making changes to the code other than comments.
 
-##7/1/2021
+## 7/1/2021
 
 **figuring out how to making window size dyamic**\
 I've added a bunch of comments to the code (the file static_grouped.html) and finally found a piece that we will definitely want to change to make the screen size dynamic! each scenario has a variable height2 which affects how close the "I am ready to see the next question button" is to the image. Each scenario has its own height2 so I will probably make a function that automatically decreases height2 based on the window size to add in to the already existing height2 values. Also online 143 there is a variable icon_scale which controls the size of the people. The var margin on line 144 controls how close the image is to the words above it. Then there is the margin for the four labels above the image around line 14. 
 
-##7/2/2021
+## 7/2/2021
 
 **Minimum instead of dynamic window size**\
 Mel decided instead of making the window size dynamic we would just make a minimum screen size. If their screen size is too small at the beginning they can't take the study and if they make the window size smaller in the middle of the study we prevent them from continuing until they make the screen size bigger. *Frustration from once again doing work that was later decided unecessary.* This is much easier and I implemented it with an event listener for screen size and an alert pop up.
 
- 
+## 7/7/2021
+
+**Getting a code base for Ab's covid bayes project and finalizing politics scenarios**\
+For Ab's Covid Bayes (no longer covid lol) we are starting from Mel's code since she made the fun cool parameterized scenarios instead of a bunch of htmls. BUT theres a bunch of stuff we need undo that Mel added for her project that we don't need. We have a running to do list in slack of stuff we need to change. Ab also sent us their version of the code, which is all in google docs??? I don't even know how that works. But Addie copied it all to a github so we can compare them more easily (thank the lords). Next steps are figure out what all we need to change, change it, and add our scenarios. Ab didn't have access to Mels code, so I made the base repository which I guess everyone will fork from and then I will be the pull-request acceptor??? I won't be able to double check that no ones changes anything critical cause I only know what like 15% of the code does, hopefully that goes ok lol.
+
+**Narrowing down politics scenarios**\
+We've been working on this for a while even though I haven't written updates, Esa and I came up with a bunch of possible scenarios and a handful of sources and talked them over with the rest of the group to pick the most feasible ones. I didn't realize how much of a barrier finding good studies and numbers would be. The scenarios I ended up with are not as compelling as I want, but finding better ones would be haaaard, just finding these took a long ass time (am I allowed to cuss in a lab journal? I'm gonna decide yes). I found solid studies and calculated the numbers for 4 scenarios. We only need 3, so we yeeted the one about gun/not-gun murder/suicide because Ab said we might have more trouble getting that through the IRB because its an upsetting topic to ask people to think about.
+
+## 7/8/2021
+
+**phrasing politics scenarios**\
