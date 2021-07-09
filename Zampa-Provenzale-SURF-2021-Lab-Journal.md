@@ -191,3 +191,9 @@ We've been working on this for a while even though I haven't written updates, Es
 ## 7/8/2021
 
 **phrasing politics scenarios**\
+
+**taking fruit out of the survey for Ab is hard**\
+I'm working on taking the fruit code out of the bayes study, but its hard. There is a lot of it and its pretty integrated and not commented. I just tried commenting out one chunk, and not only did the code break but it made my computer panic and had to restart, which made this project scarier.
+
+**I got fruit out of the survey for Ab**\
+AHHHHHH I did it!!!!!! I found the thing!!!!! I commented out two lines of code and now there is no fruit in the study. EEK. The first line was basically "draw the second task" in static_grouped.html and the second line was taking out the fruit directions page in index.html. There is a looooot of unused code in the static_grouped which we could try taking out to make it cleaner and not have the computer doing stuff we don't need it to but it might not be worth the learning curve, and we already don't have any FRUIT. Yay.
