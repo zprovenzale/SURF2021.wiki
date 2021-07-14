@@ -197,3 +197,25 @@ I'm working on taking the fruit code out of the bayes study, but its hard. There
 
 **I GOT FRUIT OUT OF THE STUDY FOR AB**\
 AHHHHHH I did it!!!!!! I found the thing!!!!! I commented out two lines of code and now there is no fruit in the study. EEK. The first line was basically "draw the fruit task" in static_grouped.html and the second line was the "go to the fruit directions page" in index.html. There is a looooot of unused code in the static_grouped and also unused files which we could try taking out to make it cleaner and not have the computer doing stuff we don't need it to but it might not be worth the learning curve, and we already don't have any FRUIT. Yay.
+
+## 7/12/2021
+
+**Adding question for Mel**\
+For Mel I added a "did the image change" question and yes/no buttons that remember whether the user was right or wrong. Which was harder than it sounds buttons in html are not what I am used to. And we randomly decided whether a square would change and which square.
+
+**To do list for Ab**\
+* Make sure there’s a file for each page and add them to the index
+* Try to figure out drag and drop
+* Change the consent and instructions page text
+* Add “are u surprised* question to the graph page
+* Add scenario text
+* Make all 3 scenario pages show up, in a random order
+
+
+## 7/13/2021
+
+**Polishing for Mel**\
+Resized grey rectangle, repositioned buttons.
+
+**Trying and failing to add a question for Ab**\
+I've spent ten thousand years trying to add the were-you-surprised question after the other questions and its hard. I spent a while editing this function and nothing seemed to be changing so I COMMENTED THE WHOLE THING OUT AND STILL NOTHING CHANGED. So I guess that function is still around but not actually doing anything? Grrrrrrrrr. I'm so confused I don't get what's happening ):
