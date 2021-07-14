@@ -239,3 +239,4 @@ First of all, I crocheted a duck. Duck debugging is an adorable idea and I am ob
 *The next button is always there, it should only show up when they're done with all the scenarios
 *The line underneath the "ready to see the question" button disappears often
 *The surprise answer should reset every time, right now it shows up again as whatever their last answer was
+*Rn 8 scenarios show up, it should just be our 3
