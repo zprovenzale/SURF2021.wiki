@@ -198,6 +198,8 @@ I'm working on taking the fruit code out of the bayes study, but its hard. There
 **I GOT FRUIT OUT OF THE STUDY FOR AB**\
 AHHHHHH I did it!!!!!! I found the thing!!!!! I commented out two lines of code and now there is no fruit in the study. EEK. The first line was basically "draw the fruit task" in static_grouped.html and the second line was the "go to the fruit directions page" in index.html. There is a looooot of unused code in the static_grouped and also unused files which we could try taking out to make it cleaner and not have the computer doing stuff we don't need it to but it might not be worth the learning curve, and we already don't have any FRUIT. Yay.
 
+
+
 ## 7/12/2021
 
 **Adding question for Mel**\
@@ -211,6 +213,10 @@ For Mel I added a "did the image change" question and yes/no buttons that rememb
 * Add scenario text
 * Make all 3 scenario pages show up, in a random order
 
+## 7/9/2021
+
+**Joining Gans Project**\
+YALL ADDIE AND ESA ARE DOING GANS!!!!!! THE TREE THING FROM THE PERSON WHO VISITED JORDANS VISUAL ANALYTICS CLASS!!! I thought the tree thing was soooo cool I am so delighted to work on this project with them. We're doing hands instead of trees, first step is making a program that can tell if a the pic is showing the left/right front/back of the hand
 
 ## 7/13/2021
 
