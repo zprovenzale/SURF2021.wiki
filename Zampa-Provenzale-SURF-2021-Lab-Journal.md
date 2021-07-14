@@ -228,3 +228,8 @@ I've spent ten thousand years trying to add the were-you-surprised question afte
 
 **Duck**\
 I need to make a duck.
+
+## 7/14/2021
+
+**Duck and Ab update**\
+First of all, I crocheted a duck. Duck debugging is an adorable idea and I am obsessed. Second of all, I was right about the function that affected the question for Ab, the commenting out not changing anything must have been a fluke of not saving or something. I did finally get the question added with a slider and in the same place as the first question and everything.
