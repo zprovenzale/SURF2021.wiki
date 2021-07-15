@@ -241,3 +241,8 @@ Bugs to fix for adding all the pages for Ab**\
 * The surprise answer should reset every time, right now it shows up again as whatever their last answer was
 * Rn 8 scenarios show up, it should just be our 3 - fixed
 * This visualization doesn't show up for the last scenario? - fixed
+
+## 7/14/2021
+
+**Learning gans, finding bugs**\
+Today I read up on gans and worked on the stuff above for Ab. And I helped someone find a bug they were struggling with! That was fun, I like debugging.
