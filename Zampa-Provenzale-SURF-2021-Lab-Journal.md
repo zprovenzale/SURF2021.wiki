@@ -234,10 +234,10 @@ I need to make a duck.
 **Duck and Ab update**\
 First of all, I crocheted a duck. Duck debugging is an adorable idea and I am obsessed. Second of all, I was right about the function that affected the question for Ab, the commenting out not changing anything must have been a fluke of not saving or something. I did finally get the question added with a slider and in the same place as the first question and everything.
 
-**Bugs to fix for adding all the pages for Ab**\
-*If you click the "ready to see the question" button while the surprise question is being asked, the first questions show up too. - fixed
-*The next button is always there, it should only show up when they're done with all the scenarios
-*The line underneath the "ready to see the question" button disappears often
-*The surprise answer should reset every time, right now it shows up again as whatever their last answer was
-*Rn 8 scenarios show up, it should just be our 3 - fixed
-*This visualization doesn't show up for the last scenario? - fixed
+Bugs to fix for adding all the pages for Ab**\
+* If you click the "ready to see the question" button while the surprise question is being asked, the first questions show up too. - fixed
+* The next button is always there, it should only show up when they're done with all the scenarios
+* The line underneath the "ready to see the question" button disappears often
+* The surprise answer should reset every time, right now it shows up again as whatever their last answer was
+* Rn 8 scenarios show up, it should just be our 3 - fixed
+* This visualization doesn't show up for the last scenario? - fixed
